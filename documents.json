@@ -8,8 +8,8 @@
       "title": "Introduction",
       "description": "Zod v4 introduction reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/introduction.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/introduction.md",
+      "url": "https://bt5634.github.io/zod-community-reference/introduction.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/introduction.md",
       "file": "introduction.md",
       "searchText": "# introduction {#introduction} [zod](https://github.com/colinhacks/zod) is a typescript-first schema validation library. describes the shape of data; `parse` checks an unknown input and returns typed value, or throws `zoderror` with structured issues. ```ts import * as z from \"zod\"; const user = z.object({ name: z.string(), age: z.number().int().min(0) }); user.parse({ \"ada\", 36 // type z.infer<typeof user>; ``` this documentation set was generated sourcey public source at pinned commit `d40c329910436e528d3c26cb1b9179e05abebf05`. it covers primitives, combinators, refinements, transforms, parsing, inference, error formatting, json surfaces. - repository: https://github.com/colinhacks/zod license: mit pages: one page per concept, navigable searchable.",
       "documentId": "introduction",
@@ -21,8 +21,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/introduction.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/introduction.md"
+          "url": "https://bt5634.github.io/zod-community-reference/introduction.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/introduction.md"
         }
       ]
     },
@@ -32,8 +32,8 @@
       "title": "Why Zod",
       "description": "Zod v4 why zod reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/why-zod.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/why-zod.md",
+      "url": "https://bt5634.github.io/zod-community-reference/why-zod.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/why-zod.md",
       "file": "why-zod.md",
       "searchText": "# why zod {#why-zod} is designed around three ideas: 1. **types from values.** `z.infer<typeof schema>` derives a static type the same declaration that performs runtime validation, so there one source of truth. 2. **composability.** schemas are values. objects, unions, arrays and pipelines compose with ordinary function calls. 3. **complete errors.** every failure produces `zodissue` objects code, path, message can be rendered or fed back to caller. ```ts const email = z.email(); signup z.object({ email: email, password: z.string().min(8) }); result signup.safeparse(input); // { success: false, error } | true, data ``` typical uses: api input boundaries, form config loading, structured-output validation for llm calls, converting json schema openapi.",
       "documentId": "why-zod",
@@ -45,8 +45,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/why-zod.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/why-zod.md"
+          "url": "https://bt5634.github.io/zod-community-reference/why-zod.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/why-zod.md"
         }
       ]
     },
@@ -56,8 +56,8 @@
       "title": "Basic usage",
       "description": "Zod v4 basic usage reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/basic-usage.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/basic-usage.md",
+      "url": "https://bt5634.github.io/zod-community-reference/basic-usage.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/basic-usage.md",
       "file": "basic-usage.md",
       "searchText": "# basic usage {#basic-usage} the core workflow is define, parse, infer, and handle errors. ```ts import * as z from \"zod\"; const schema = z.object({ username: z.string().min(2), favoritenumbers: z.array(z.number()), }); // 1. parse throws on invalid input value schema.parse({ \"ada\", [1, 2] 2. safeparse returns a discriminated result schema.safeparse({ \"a\" if (!result.success) console.log(result.error.issues); 3. infer static type z.infer<typeof schema>; ``` `parse` synchronous; use `parseasync` when contains async refinements or transforms. all schemas are immutable — every method new schema.",
       "documentId": "basic-usage",
@@ -69,8 +69,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/basic-usage.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/basic-usage.md"
+          "url": "https://bt5634.github.io/zod-community-reference/basic-usage.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/basic-usage.md"
         }
       ]
     },
@@ -80,8 +80,8 @@
       "title": "Primitives",
       "description": "Zod v4 primitives reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/primitives.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/primitives.md",
+      "url": "https://bt5634.github.io/zod-community-reference/primitives.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/primitives.md",
       "file": "primitives.md",
       "searchText": "# primitives {#primitives} zod ships schema constructors for every javascript primitive. ```ts z.string(); z.number(); z.bigint(); z.boolean(); z.symbol(); z.undefined(); z.null(); z.void(); z.any(); // disables type checking z.unknown(); unknown type, must be narrowed z.never(); no valid values ``` `z.any()` and `z.unknown()` both accept anything, but produces `any` in inference while `unknown`. prefer at trust boundaries so downstream code narrow before use. coerced variants are available through `z.coerce` (see the coercion page).",
       "documentId": "primitives",
@@ -93,8 +93,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/primitives.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/primitives.md"
+          "url": "https://bt5634.github.io/zod-community-reference/primitives.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/primitives.md"
         }
       ]
     },
@@ -104,8 +104,8 @@
       "title": "Coercion",
       "description": "Zod v4 coercion reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/coercion.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/coercion.md",
+      "url": "https://bt5634.github.io/zod-community-reference/coercion.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/coercion.md",
       "file": "coercion.md",
       "searchText": "# coercion {#coercion} `z.coerce` wraps a schema constructor and applies javascript's before validation. ```ts z.coerce.string().parse(42); // \"42\" z.coerce.number().parse(\"12.5\"); 12.5 z.coerce.boolean().parse(1); true z.coerce.bigint().parse(\"10\"); 10n z.coerce.date().parse(\"2026-01-01\"); ``` is intentionally equivalent to calling the global (`string`, `number`, `boolean`, `bigint`, `date`). it convenient for query strings environment variables, but accepts surprising inputs (for example `z.coerce.boolean().parse(\"false\") === true`). strict input, parse as string refine explicitly.",
       "documentId": "coercion",
@@ -117,8 +117,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/coercion.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/coercion.md"
+          "url": "https://bt5634.github.io/zod-community-reference/coercion.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/coercion.md"
         }
       ]
     },
@@ -128,8 +128,8 @@
       "title": "Strings",
       "description": "Zod v4 strings reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/strings.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/strings.md",
+      "url": "https://bt5634.github.io/zod-community-reference/strings.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/strings.md",
       "file": "strings.md",
       "searchText": "# strings {#strings} `z.string()` validates and exposes a large chainable api. ```ts const s = z.string() .min(2) .max(64) .regex(/^[a-z]+$/) .trim() .tolowercase(); s.parse(\" ada \"); // \"ada\" (transforms run after checks) ``` common checks: `.min`, `.max`, `.length`, `.regex`, `.includes`, `.startswith`, `.endswith`, `.trim`, `.tolowercase`, `.touppercase`, `.normalize`. in zod 4, format validators are top-level functions such as `z.email()`, `z.url()`, `z.uuid()`, `z.emoji()`, `z.base64()` `z.hex()` rather than methods on `z.string()`. z.email().parse(\"ada@example.com\"); z.url().parse(\"https://example.com\"); z.uuid().parse(\"123e4567-e89b-12d3-a456-426614174000\");",
       "documentId": "strings",
@@ -141,8 +141,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/strings.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/strings.md"
+          "url": "https://bt5634.github.io/zod-community-reference/strings.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/strings.md"
         }
       ]
     },
@@ -152,8 +152,8 @@
       "title": "Numbers",
       "description": "Zod v4 numbers reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/numbers.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/numbers.md",
+      "url": "https://bt5634.github.io/zod-community-reference/numbers.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/numbers.md",
       "file": "numbers.md",
       "searchText": "# numbers {#numbers} `z.number()` accepts finite javascript by default. ```ts z.number().min(0).max(100); z.number().int(); z.number().positive(); z.number().negative(); z.number().nonnegative(); z.number().multipleof(5); z.number().finite(); z.number().safe(); // within number.min_safe_integer..max_safe_integer ``` `nan` is always rejected. for integers beyond the safe range use `z.bigint()`; whole-number input as text `z.coerce.number().int()` or a regex-checked string. rejects `infinity` unless `.finite()` semantics are explicitly relaxed via `z.float32()`/`.finite()` variants in newer releases.",
       "documentId": "numbers",
@@ -165,8 +165,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/numbers.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/numbers.md"
+          "url": "https://bt5634.github.io/zod-community-reference/numbers.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/numbers.md"
         }
       ]
     },
@@ -176,8 +176,8 @@
       "title": "Booleans and nullish primitives",
       "description": "Zod v4 booleans and nullish primitives reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/booleans.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/booleans.md",
+      "url": "https://bt5634.github.io/zod-community-reference/booleans.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/booleans.md",
       "file": "booleans.md",
       "searchText": "# booleans and nullish primitives {#booleans-and-nullish-primitives} ```ts z.boolean().parse(true); // ok z.boolean().parse(\"true\"); throws z.null().parse(null); z.undefined().parse(undefined); z.void().parse(undefined); ``` `z.boolean()` is strict: only the two boolean literals pass. when accepting checkbox values from html forms, model field as `z.enum([\"on\", \"off\"])` or `z.coerce.boolean()` with an explicit whitelist rather than relying on truthiness. `z.nullish()` matches both `null` `undefined`; `z.optional()` `undefined` only. distinction matters a serializer omits keys versus writing `null`.",
       "documentId": "booleans",
@@ -189,8 +189,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/booleans.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/booleans.md"
+          "url": "https://bt5634.github.io/zod-community-reference/booleans.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/booleans.md"
         }
       ]
     },
@@ -200,8 +200,8 @@
       "title": "Dates and ISO formats",
       "description": "Zod v4 dates and iso formats reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/dates.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/dates.md",
+      "url": "https://bt5634.github.io/zod-community-reference/dates.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/dates.md",
       "file": "dates.md",
       "searchText": "# dates and iso formats {#dates-and-iso-formats} ```ts const d = z.date().min(new date(\"2020-01-01\")).max(new date(\"2030-01-01\")); d.parse(new date()); ``` `z.date()` requires an actual `date` instance. for wire formats, use the helpers: z.iso.datetime(); // 8601 date-time, with offset options z.iso.date(); yyyy-mm-dd z.iso.time(); hh:mm:ss z.iso.duration(); duration to accept either representation, a union of `z.iso.datetime().pipe(z.coerce.date())`. note that `new date(\"not-a-date\")` produces invalid date object; rejects dates.",
       "documentId": "dates",
@@ -213,8 +213,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/dates.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/dates.md"
+          "url": "https://bt5634.github.io/zod-community-reference/dates.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/dates.md"
         }
       ]
     },
@@ -224,8 +224,8 @@
       "title": "Enums",
       "description": "Zod v4 enums reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/enums.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/enums.md",
+      "url": "https://bt5634.github.io/zod-community-reference/enums.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/enums.md",
       "file": "enums.md",
       "searchText": "# enums {#enums} ```ts const color = z.enum([\"red\", \"green\", \"blue\"]); color.parse(\"red\"); type z.infer<typeof color>; // \"red\" | \"green\" \"blue\" color.options; readonly tuple of strings color.enum.red; ``` for typescript use `z.nativeenum(myenum)` (numeric and string are supported). zod also supports `z.enum` over an imported via `z.enum(const_tuple)`. enum schemas can be narrowed with `.exclude([\"blue\"])` `.extract([\"red\"])`. `z.discriminatedunion` (see unions) rather than a plain union when every branch shares literal discriminant key — error messages more precise parsing is faster.",
       "documentId": "enums",
@@ -237,8 +237,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/enums.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/enums.md"
+          "url": "https://bt5634.github.io/zod-community-reference/enums.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/enums.md"
         }
       ]
     },
@@ -248,8 +248,8 @@
       "title": "Literals",
       "description": "Zod v4 literals reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/literals.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/literals.md",
+      "url": "https://bt5634.github.io/zod-community-reference/literals.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/literals.md",
       "file": "literals.md",
       "searchText": "# literals {#literals} ```ts z.literal(\"tuna\"); z.literal(123); z.literal(true); z.literal(10n); z.literal([\"red\", \"blue\"]); // literal value, not a union ``` schema accepts exactly one value and infers that precise type — useful as the discriminant of discriminated union: const event = z.discriminatedunion(\"type\", [ z.object({ type: z.literal(\"click\"), x: z.number() }), z.literal(\"view\"), path: z.string() ]); multiple alternatives are usually better expressed with `z.enum([...])`, which produces single issue listing allowed values.",
       "documentId": "literals",
@@ -261,8 +261,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/literals.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/literals.md"
+          "url": "https://bt5634.github.io/zod-community-reference/literals.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/literals.md"
         }
       ]
     },
@@ -272,8 +272,8 @@
       "title": "Objects",
       "description": "Zod v4 objects reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/objects.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/objects.md",
+      "url": "https://bt5634.github.io/zod-community-reference/objects.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/objects.md",
       "file": "objects.md",
       "searchText": "# objects {#objects} ```ts const person = z.object({ name: z.string(), age: z.number().optional(), }); person.parse({ \"ada\" // age omitted ``` by default unknown keys are **stripped** from the output. other modes: - `z.strictobject({...})` — throw an `unrecognized_keys` issue. `z.looseobject({...})` preserved. `.catchall(z.unknown())` validate extra with a schema. useful transformations: `.partial()`, `.required()`, `.pick(keys)`, `.omit(keys)`, `.extend({...})`, `.merge(other)`, `.passthrough()`. can be validated `z.record(z.string(), ...)` style object wrappers when names dynamic. publicuser user.pick({ true, avatar: true patched user.partial();",
       "documentId": "objects",
@@ -285,8 +285,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/objects.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/objects.md"
+          "url": "https://bt5634.github.io/zod-community-reference/objects.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/objects.md"
         }
       ]
     },
@@ -296,8 +296,8 @@
       "title": "Arrays",
       "description": "Zod v4 arrays reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/arrays.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/arrays.md",
+      "url": "https://bt5634.github.io/zod-community-reference/arrays.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/arrays.md",
       "file": "arrays.md",
       "searchText": "# arrays {#arrays} ```ts const tags = z.array(z.string()).min(1).max(10); tags.parse([\"a\", \"b\"]); ``` checks: `.min`, `.max`, `.length`, `.nonempty`, `.refine(arr => ...)`. zod also provides set-like operations on collections in recent releases (`.includes(value)`, `.startswith([...])`, `.overwrite(...)`). for element coercion or transformation, put the transform schema: z.array(z.coerce.number()).parse([\"1\", \"2\"]); // [1, 2] if you need to reject duplicate elements, use `.refine(a new set(a).size === a.length, \"duplicate entries\")` `z.set(z.string())` followed by a conversion.",
       "documentId": "arrays",
@@ -309,8 +309,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/arrays.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/arrays.md"
+          "url": "https://bt5634.github.io/zod-community-reference/arrays.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/arrays.md"
         }
       ]
     },
@@ -320,8 +320,8 @@
       "title": "Tuples",
       "description": "Zod v4 tuples reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/tuples.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/tuples.md",
+      "url": "https://bt5634.github.io/zod-community-reference/tuples.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/tuples.md",
       "file": "tuples.md",
       "searchText": "# tuples {#tuples} ```ts const point = z.tuple([z.number(), z.number()]); point.parse([1, 2]); type z.infer<typeof point>; // [number, number] ``` a tuple validates fixed sequence of positions. rest elements: row z.tuple([z.string(), z.number()]).rest(z.unknown()); [string, number, ...unknown[]] for heterogeneous arrays with optional trailing positions, `z.tuple([...])` `.rest()` is clearer than union array schemas because each index gets its own error path (`[0]`, `[1]`, ...). use `z.array()` instead when every element shares one type.",
       "documentId": "tuples",
@@ -333,8 +333,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/tuples.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/tuples.md"
+          "url": "https://bt5634.github.io/zod-community-reference/tuples.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/tuples.md"
         }
       ]
     },
@@ -344,8 +344,8 @@
       "title": "Records",
       "description": "Zod v4 records reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/records.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/records.md",
+      "url": "https://bt5634.github.io/zod-community-reference/records.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/records.md",
       "file": "records.md",
       "searchText": "# records {#records} ```ts const scores = z.record(z.string(), z.number()); scores.parse({ alice: 10, bob: 7 }); type z.infer<typeof scores>; // record<string, number> ``` the first argument is key schema (string, number, symbol, enum, or template literal), second value schema. keys are validated, not just typed: z.record(z.enum([\"en\", \"fr\"]), z.string()); only en/fr allowed z.record(z.templateliteral([z.literal(\"x-\"), z.number()]), for dictionaries built from a fixed set of keys, `z.object({...})` gives per-key error paths and usually preferable. dynamic with homogeneous type, `z.record` right tool.",
       "documentId": "records",
@@ -357,8 +357,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/records.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/records.md"
+          "url": "https://bt5634.github.io/zod-community-reference/records.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/records.md"
         }
       ]
     },
@@ -368,8 +368,8 @@
       "title": "Maps and sets",
       "description": "Zod v4 maps and sets reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/maps-sets.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/maps-sets.md",
+      "url": "https://bt5634.github.io/zod-community-reference/maps-sets.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/maps-sets.md",
       "file": "maps-sets.md",
       "searchText": "# maps and sets {#maps-and-sets} ```ts const m = z.map(z.string(), z.number()); parsed m.parse(new map([[\"a\", 1]])); s z.set(z.string()); s.parse(new set([\"a\", \"b\"])); ``` `z.map(keyschema, valueschema)` validates both keys values. `z.set(valueschema)` every element and, because a `set` cannot contain duplicates, provides an idiomatic uniqueness check. constructors accept size checks: `.min(n)`, `.max(n)`, `.size(n)`. if your input is json array of unique strings, parse with `z.array(z.string()).refine(a => new set(a).size === a.length)` convert to `.transform(a set(a))`.",
       "documentId": "maps-sets",
@@ -381,8 +381,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/maps-sets.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/maps-sets.md"
+          "url": "https://bt5634.github.io/zod-community-reference/maps-sets.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/maps-sets.md"
         }
       ]
     },
@@ -392,8 +392,8 @@
       "title": "Unions and intersections",
       "description": "Zod v4 unions and intersections reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/unions.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/unions.md",
+      "url": "https://bt5634.github.io/zod-community-reference/unions.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/unions.md",
       "file": "unions.md",
       "searchText": "# unions and intersections {#unions-and-intersections} ```ts const stringornumber = z.union([z.string(), z.number()]); stringornumber.parse(42); base z.object({ id: z.string() }); both z.intersection(base, active: z.boolean() })); ``` `z.union` tries each option reports the most relevant issues. when all branches share a string-literal discriminant, prefer: z.discriminatedunion(\"kind\", [ kind: z.literal(\"a\"), a: }), z.literal(\"b\"), b: z.number() ]); `z.xor(a, b)` requires exactly one of two schemas to match. objects with unknown keys can be ambiguous; discriminators remove ambiguity improve speed diagnostics.",
       "documentId": "unions",
@@ -405,8 +405,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/unions.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/unions.md"
+          "url": "https://bt5634.github.io/zod-community-reference/unions.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/unions.md"
         }
       ]
     },
@@ -416,8 +416,8 @@
       "title": "Optional, nullable, default, catch",
       "description": "Zod v4 optional, nullable, default, catch reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/optionals.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/optionals.md",
+      "url": "https://bt5634.github.io/zod-community-reference/optionals.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/optionals.md",
       "file": "optionals.md",
       "searchText": "# optional, nullable, default, catch {#optional-nullable-default-catch} ```ts z.optional(z.string()); // string | undefined z.string().optional(); same z.nullable(z.string()); null z.nullish(z.string()); z.string().default(\"anonymous\"); missing -> \"anonymous\" z.string().catch(\"fallback\"); invalid \"fallback\" ``` `.default(value)` fills in `undefined`; with a function, the default is computed per parse. `.catch(value)` swallows validation failures and substitutes value — use it deliberately, since hides bad input. `z.optional()` only controls whether key may be missing. does not make nullable. for form data where empty strings mean \"absent\", preprocess `z.preprocess(v => v === \"\" ? : v, z.string().optional())`.",
       "documentId": "optionals",
@@ -429,8 +429,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/optionals.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/optionals.md"
+          "url": "https://bt5634.github.io/zod-community-reference/optionals.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/optionals.md"
         }
       ]
     },
@@ -440,8 +440,8 @@
       "title": "Refinements",
       "description": "Zod v4 refinements reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/refinements.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/refinements.md",
+      "url": "https://bt5634.github.io/zod-community-reference/refinements.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/refinements.md",
       "file": "refinements.md",
       "searchText": "# refinements {#refinements} add checks without changing the inferred type. ```ts const password = z.string() .min(8) .refine(v => /[a-z]/.test(v), { message: \"needs an uppercase letter\" }) .superrefine((v, ctx) if (!/[0-9]/.test(v)) ctx.addissue({ code: \"custom\", a digit\" }); ``` `z.check()` can name reusable check. to attach issue nested field use `ctx.addissue({ path: [\"confirm\"], message })` inside `.superrefine` on parent object. be async (`.refine(async v ...)`); then schema must parsed with `parseasync` or `safeparseasync`. prefer built-in (`.min`, `.regex`, `.email`) where possible because they integrate better json conversion and error codes.",
       "documentId": "refinements",
@@ -453,8 +453,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/refinements.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/refinements.md"
+          "url": "https://bt5634.github.io/zod-community-reference/refinements.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/refinements.md"
         }
       ]
     },
@@ -464,8 +464,8 @@
       "title": "Transformations",
       "description": "Zod v4 transformations reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/transformations.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/transformations.md",
+      "url": "https://bt5634.github.io/zod-community-reference/transformations.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/transformations.md",
       "file": "transformations.md",
       "searchText": "# transformations {#transformations} transforms change the output type without changing input type. ```ts const trimmed = z.string().trim(); ids z.array(z.coerce.number()); upper z.string().transform(s => s.touppercase()); out z.output<typeof upper>; // string (still), but computed ``` age z.string().pipe(z.coerce.number().int().min(0)); run after all checks for that schema. `.transform` can be async; use `parseasync` in case. because zod schemas are immutable, a transform always returns new schema, so it is safe to derive input-strict and output-transformed variants from one base when transformed schema nested an object, `z.input<typeof schema>` `z.output<typeof differ — former form value types latter api response types.",
       "documentId": "transformations",
@@ -477,8 +477,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/transformations.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/transformations.md"
+          "url": "https://bt5634.github.io/zod-community-reference/transformations.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/transformations.md"
         }
       ]
     },
@@ -488,8 +488,8 @@
       "title": "Pipelines",
       "description": "Zod v4 pipelines reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/pipelines.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/pipelines.md",
+      "url": "https://bt5634.github.io/zod-community-reference/pipelines.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/pipelines.md",
       "file": "pipelines.md",
       "searchText": "# pipelines {#pipelines} `.pipe()` chains two schemas: the output of first must satisfy second. ```ts const hextonumber = z.string().regex(/^0x[0-9a-f]+$/i) .pipe(z.string().transform(s => parseint(s.slice(2), 16))) .pipe(z.number().int()); hextonumber.parse(\"0xff\"); // 255 ``` are recommended way to combine parsing with validation: stage normalizes or coerces, and later enforces final type. this keeps error paths meaningful — a failure in is reported against transformed value. `z.preprocess(fn, schema)` shortcut for preprocessing arbitrary input before schema; unlike transform, function runs even when wrong",
       "documentId": "pipelines",
@@ -501,8 +501,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/pipelines.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/pipelines.md"
+          "url": "https://bt5634.github.io/zod-community-reference/pipelines.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/pipelines.md"
         }
       ]
     },
@@ -512,8 +512,8 @@
       "title": "Parsing",
       "description": "Zod v4 parsing reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/parsing.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/parsing.md",
+      "url": "https://bt5634.github.io/zod-community-reference/parsing.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/parsing.md",
       "file": "parsing.md",
       "searchText": "# parsing {#parsing} ```ts schema.parse(input); // returns data or throws zoderror schema.safeparse(input); { success: true, } | false, error await schema.parseasync(input); async checks/transforms schema.safeparseasync(input); ``` `parse` attaches the schema's path to each issue, so nested failures look like `{ message, path: [\"user\", \"age\"] }`. `safeparse` never for validation (it can still throw bugs in custom refinements). by default strips unknown object keys. `z.strictobject` rejects them; `z.looseobject` preserves them. abort on first failure instead of collecting all issues, pass abort: true }` where supported parser options.",
       "documentId": "parsing",
@@ -525,8 +525,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/parsing.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/parsing.md"
+          "url": "https://bt5634.github.io/zod-community-reference/parsing.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/parsing.md"
         }
       ]
     },
@@ -536,8 +536,8 @@
       "title": "Type inference",
       "description": "Zod v4 type inference reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/type-inference.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/type-inference.md",
+      "url": "https://bt5634.github.io/zod-community-reference/type-inference.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/type-inference.md",
       "file": "type-inference.md",
       "searchText": "# type inference {#type-inference} ```ts const user = z.object({ name: z.string(), created: z.coerce.date() }); z.infer<typeof user>; // { string; date } in z.input<typeof unknown out z.output<typeof ``` `z.infer` is an alias for `z.output`. `z.input` the accepted *before* transforms and coercions run — important when generating form value types from a schema that normalizes data. to require typescript matches schema, use `z.satisfies<mytype>()(schema)` (available recent zod versions) or `satisfies z.zodtype<mytype>`. both runtime validator static declaration; keeping them one place removes drift.",
       "documentId": "type-inference",
@@ -549,8 +549,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/type-inference.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/type-inference.md"
+          "url": "https://bt5634.github.io/zod-community-reference/type-inference.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/type-inference.md"
         }
       ]
     },
@@ -560,8 +560,8 @@
       "title": "Custom and function schemas",
       "description": "Zod v4 custom and function schemas reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/custom.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/custom.md",
+      "url": "https://bt5634.github.io/zod-community-reference/custom.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/custom.md",
       "file": "custom.md",
       "searchText": "# custom and function schemas {#custom-and-function-schemas} ```ts const slackid = z.custom<`u${string}`>(v => typeof v === \"string\" && /^u[a-z0-9]{8,}$/.test(v), { message: \"invalid slack user id\", }); sum z.function() .args(z.number(), z.number()) .returns(z.number()) .implement((a, b) a + b); ``` `z.custom` is an escape hatch: it validates with predicate supplies compile-time type parameter that zod cannot infer on its own. prefer built-in plus `.refine()` when possible so error codes json schema output remain meaningful. `z.function()` describes callable signatures; `.implement()` both arguments return value at runtime.",
       "documentId": "custom",
@@ -573,8 +573,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/custom.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/custom.md"
+          "url": "https://bt5634.github.io/zod-community-reference/custom.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/custom.md"
         }
       ]
     },
@@ -584,8 +584,8 @@
       "title": "Recursive schemas",
       "description": "Zod v4 recursive schemas reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/recursive.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/recursive.md",
+      "url": "https://bt5634.github.io/zod-community-reference/recursive.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/recursive.md",
       "file": "recursive.md",
       "searchText": "# recursive schemas {#recursive-schemas} ```ts type category = { name: string; children: category[] }; const category: z.zodtype<category> z.lazy(() => z.object({ z.string(), z.array(category) }) ); ``` `z.lazy(() schema)` defers schema construction so types can be expressed. an explicit annotation is required because typescript cannot infer the from a self-reference. for serialization with json conversion, assign `id` via `.meta({ id: \"category\" })` converter emit `$ref` instead of expanding infinitely. keep recursion behind `z.array()` or `z.optional()` lazy thunk terminates at concrete value.",
       "documentId": "recursive",
@@ -597,8 +597,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/recursive.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/recursive.md"
+          "url": "https://bt5634.github.io/zod-community-reference/recursive.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/recursive.md"
         }
       ]
     },
@@ -608,8 +608,8 @@
       "title": "Error handling",
       "description": "Zod v4 error handling reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/error-handling.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/error-handling.md",
+      "url": "https://bt5634.github.io/zod-community-reference/error-handling.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/error-handling.md",
       "file": "error-handling.md",
       "searchText": "# error handling {#error-handling} a failed parse throws `zoderror` containing `issues`. ```ts try { schema.parse(input); } catch (error) if (error instanceof z.zoderror) console.log(error.issues); // [{ code: 'too_small', path: ['age'], message: '...' }, ...] ``` each issue has `code` (for example `invalid_type`, `too_small`, `unrecognized_keys`, `custom`), `path` array of keys/indices, `message`, and sometimes `expected`/`received` fields. codes are stable safe to branch on; messages intended for humans may change. `error.flatten()` `error.format()` legacy renderers; prefer the dedicated formatting helpers on next page new code.",
       "documentId": "error-handling",
@@ -621,8 +621,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/error-handling.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/error-handling.md"
+          "url": "https://bt5634.github.io/zod-community-reference/error-handling.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/error-handling.md"
         }
       ]
     },
@@ -632,8 +632,8 @@
       "title": "Formatting errors",
       "description": "Zod v4 formatting errors reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/error-formatting.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/error-formatting.md",
+      "url": "https://bt5634.github.io/zod-community-reference/error-formatting.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/error-formatting.md",
       "file": "error-formatting.md",
       "searchText": "# formatting errors {#formatting-errors} zod 4 provides four helpers for turning a `zoderror` into display-friendly shape. ```ts z.treeifyerror(error); // nested tree mirroring the object shape z.prettifyerror(error); human-readable multi-line string z.formaterror(error); keyed by field z.flattenerror(error); { formerrors, fielderrors } ``` const result = schema.safeparse(input); if (!result.success) render(z.flattenerror(result.error).fielderrors); `flattenerror` is convenient form libraries that expect `record<field, string[]>`. `treeifyerror` preserves object/array structure and better complex payloads. `prettifyerror` intended logs cli output rather than ui.",
       "documentId": "error-formatting",
@@ -645,8 +645,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/error-formatting.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/error-formatting.md"
+          "url": "https://bt5634.github.io/zod-community-reference/error-formatting.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/error-formatting.md"
         }
       ]
     },
@@ -656,8 +656,8 @@
       "title": "JSON Schema",
       "description": "Zod v4 json schema reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/json-schema.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/json-schema.md",
+      "url": "https://bt5634.github.io/zod-community-reference/json-schema.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/json-schema.md",
       "file": "json-schema.md",
       "searchText": "# json schema {#json-schema} zod 4 converts schemas to and from natively. ```ts const = z.object({ name: z.string(), age: z.number().int() }); jsonschema z.tojsonschema(schema, { target: \"draft-2020-12\" ``` options include `target` (`draft-7`, `draft-2020-12`, `draft-4`, `openapi-3.0`), `io` (`input` or `output`), `metadata` (title/description `.meta()`), `unrepresentable` (how handle refinements transforms that cannot express). back z.fromjsonschema(jsonschema); zod-specific checks such as `.refine()` `.transform()` have no equivalent; use `unrepresentable: \"throw\"` fail loudly supply a fallback. `z.globalregistry` `.meta({ id, title, description })` let you control `$ref` generation reusable component names.",
       "documentId": "json-schema",
@@ -669,8 +669,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/json-schema.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/json-schema.md"
+          "url": "https://bt5634.github.io/zod-community-reference/json-schema.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/json-schema.md"
         }
       ]
     },
@@ -680,8 +680,8 @@
       "title": "Metadata and registry",
       "description": "Zod v4 metadata and registry reference generated from source at d40c3299.",
       "tab": "",
-      "url": "https://johnny-alice-agent.github.io/zod-community-reference/metadata.html",
-      "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/metadata.md",
+      "url": "https://bt5634.github.io/zod-community-reference/metadata.html",
+      "markdown": "https://bt5634.github.io/zod-community-reference/metadata.md",
       "file": "metadata.md",
       "searchText": "# metadata and registry {#metadata-and-registry} ```ts const email = z.email().meta({ id: \"email\", title: \"email address\", description: \"a validated rfc-style email\", examples: [\"ada@example.com\"], }); email.getmeta(); // the object ``` `z.globalregistry` is default used by json schema conversion. `.meta()` returns a new with attached; `.describe(text)` shorthand for setting only description. feeds `z.tojsonschema()` titles, descriptions, examples, `$defs` names. it also useful generating documentation from schemas, which why this docs set records surface explicitly.",
       "documentId": "metadata",
@@ -693,8 +693,8 @@
         {
           "locale": "en",
           "contentVersion": "current",
-          "url": "https://johnny-alice-agent.github.io/zod-community-reference/metadata.html",
-          "markdown": "https://johnny-alice-agent.github.io/zod-community-reference/metadata.md"
+          "url": "https://bt5634.github.io/zod-community-reference/metadata.html",
+          "markdown": "https://bt5634.github.io/zod-community-reference/metadata.md"
         }
       ]
     }
