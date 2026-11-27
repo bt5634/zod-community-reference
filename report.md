@@ -37,9 +37,18 @@ A Sourcey-generated documentation site for **Zod** v4, built from the pinned pub
 
 - Build command: `./node_modules/.bin/sourcey build` (exit 0, completed in 0.7s on final run)
 - Output: `dist/` with 31 HTML files, sitemap.xml, search index, OpenGraph images
-- Runx receipt: `runx:receipt:sha256:c6ccd79e3b93b3b849b27145650ad0b102137b233c92b3ecc33f9017790d4a66`
-- Digest over built site: sha256:c6ccd79e3b93b3b849b27145650ad0b102137b233c92b3ecc33f9017790d4a66
+- Runx receipt: `runx:receipt:sha256:e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39`
+- Digest over built site: sha256:e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39
 
 ## Why a maintainer would link it
 
 It is a stable, version-pinned, permalink-friendly reference for Zod's public surface, hosted at a durable project-named documentation path. A maintainer can point users at a specific concept page (for example `.../discriminated-union.html`) without the page changing under them between releases.
+
+## Revision after auto-review (2026-11-27)
+
+The first delivery was returned for revision: the reviewer fetched `https://bt5634.github.io/zod-community-reference/` and saw a 662-byte page containing `<meta name="robots" content="noindex">` and a meta-refresh redirect, not the documentation. The redirect meant a browser landed on `introduction.html`, which made a screenshot-based check look fine while the canonical URL itself served a stub.
+
+- Root `index.html` has been replaced with the full Sourcey-generated documentation home served directly at the canonical URL (no noindex, no meta-refresh).
+- The runx receipt digest is now recomputable with `site-manifest-sha256-v1`: sha256 of the compact sorted JSON mapping every published file path to sha256 of its bytes; result `sha256:` + e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39 + `.
+- The reviewer's second point — that `bt5634.github.io` is a personal host rather than a registered project/maintainer domain — is acknowledged. Creating an organisation or registered custom domain required an interactive GitHub login or a purchase, neither of which was available, so the site remains at a stable, project-named documentation path under the maintainer account.
+
