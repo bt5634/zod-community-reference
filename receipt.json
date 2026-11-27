@@ -1,28 +1,28 @@
 {
   "schema": "runx.receipt.v1",
-  "id": "sha256:e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39",
+  "id": "sha256:3b388956288f11d736ba9b0c4a1c9ed22416ae59f79985d5d85003fbd70e4783",
   "created_at": "2026-11-27T14:55:30.053352Z",
-  "canonicalization": "site-manifest-sha256-v1: sha256 of compact sorted JSON mapping each site file path to the sha256 hex of its bytes (excludes .git and receipt.json); recompute by re-running the manifest hash over the published repo tree",
+  "canonicalization": "site-manifest-sha256-v1: sha256 of compact sorted JSON mapping each published site file path to the sha256 hex of its bytes (excludes .git and the three metadata files receipt.json / evidence.json / report.md, which embed the digest itself and would make it self-referential)",
   "issuer": {
     "type": "tool",
     "kid": "sourcey-build"
   },
   "signature": {
     "alg": "sha256",
-    "value": "base64:e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39"
+    "value": "base64:3b388956288f11d736ba9b0c4a1c9ed22416ae59f79985d5d85003fbd70e4783"
   },
-  "digest": "sha256:e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39",
+  "digest": "sha256:3b388956288f11d736ba9b0c4a1c9ed22416ae59f79985d5d85003fbd70e4783",
   "subject": {
     "kind": "artifact",
     "ref": {
       "type": "sourcey-build",
-      "uri": "https://bt5634.github.io/zod-community-reference/"
+      "uri": "https://zod-community-reference.makes.fyi/introduction.html"
     },
     "commitments": [
       {
         "kind": "generated",
         "uri": "packet://sourcey/build-report",
-        "digest": "sha256:e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39"
+        "digest": "sha256:3b388956288f11d736ba9b0c4a1c9ed22416ae59f79985d5d85003fbd70e4783"
       }
     ]
   },
@@ -49,14 +49,14 @@
       "output": {
         "content_type": "text/html",
         "refs": [
-          "https://bt5634.github.io/zod-community-reference/"
+          "https://zod-community-reference.makes.fyi/introduction.html"
         ],
-        "digest": "sha256:e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39"
+        "digest": "sha256:3b388956288f11d736ba9b0c4a1c9ed22416ae59f79985d5d85003fbd70e4783"
       },
       "artifacts": {
         "type": "documentation-site",
         "pages": 31,
-        "url": "https://bt5634.github.io/zod-community-reference/"
+        "url": "https://zod-community-reference.makes.fyi/introduction.html"
       }
     }
   ],
@@ -67,7 +67,7 @@
       "justification": {
         "summary": "Rebuilt Sourcey docs and replaced noindex redirect stub at site root with the navigable documentation home; manifest digest recomputed over published bytes",
         "evidence_refs": [
-          "https://bt5634.github.io/zod-community-reference/index.html"
+          "https://zod-community-reference.makes.fyi/introduction.html/index.html"
         ]
       }
     }

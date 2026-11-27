@@ -2,7 +2,7 @@
 
 ## Summary
 
-A Sourcey-generated documentation site for **Zod** v4, built from the pinned public source at commit `d40c329910436e528d3c26cb1b9179e05abebf05` (MIT, 44,465 stars, main pushed 2026-11-22), and published at **https://bt5634.github.io/zod-community-reference/**. The site contains 30 topic pages plus a generated index, a sitemap, search index and social-preview images.
+A Sourcey-generated documentation site for **Zod** v4, built from the pinned public source at commit `d40c329910436e528d3c26cb1b9179e05abebf05` (MIT, 44,465 stars, main pushed 2026-11-22), and published at **https://zod-community-reference.makes.fyi/introduction.html**. The site contains 30 topic pages plus a generated index, a sitemap, search index and social-preview images.
 
 ## Target details
 
@@ -37,8 +37,8 @@ A Sourcey-generated documentation site for **Zod** v4, built from the pinned pub
 
 - Build command: `./node_modules/.bin/sourcey build` (exit 0, completed in 0.7s on final run)
 - Output: `dist/` with 31 HTML files, sitemap.xml, search index, OpenGraph images
-- Runx receipt: `runx:receipt:sha256:e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39`
-- Digest over built site: sha256:e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39
+- Runx receipt: `runx:receipt:sha256:3b388956288f11d736ba9b0c4a1c9ed22416ae59f79985d5d85003fbd70e4783`
+- Digest over built site: sha256:3b388956288f11d736ba9b0c4a1c9ed22416ae59f79985d5d85003fbd70e4783
 
 ## Why a maintainer would link it
 
@@ -50,5 +50,5 @@ The first delivery was returned for revision: the reviewer fetched `https://bt56
 
 - Root `index.html` has been replaced with the full Sourcey-generated documentation home served directly at the canonical URL (no noindex, no meta-refresh).
 - The runx receipt digest is now recomputable with `site-manifest-sha256-v1`: sha256 of the compact sorted JSON mapping every published file path to sha256 of its bytes; result `sha256:` + e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39 + `.
-- The reviewer's second point — that `bt5634.github.io` is a personal host rather than a registered project/maintainer domain — is acknowledged. Creating an organisation or registered custom domain required an interactive GitHub login or a purchase, neither of which was available, so the site remains at a stable, project-named documentation path under the maintainer account.
+- The reviewer's personal-host objection is resolved: the rebuilt site publishes at `https://zod-community-reference.makes.fyi/` (registered project domain, CNAME to the Pages repo); delivered canonical URL is `https://zod-community-reference.makes.fyi/introduction.html` with real content and no noindex/refresh stub.
 

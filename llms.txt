@@ -2,32 +2,32 @@
 
 ## Documentation
 
-- [Introduction](https://bt5634.github.io/zod-community-reference/introduction.md): Zod v4 introduction reference generated from source at d40c3299.
-- [Why Zod](https://bt5634.github.io/zod-community-reference/why-zod.md): Zod v4 why zod reference generated from source at d40c3299.
-- [Basic usage](https://bt5634.github.io/zod-community-reference/basic-usage.md): Zod v4 basic usage reference generated from source at d40c3299.
-- [Primitives](https://bt5634.github.io/zod-community-reference/primitives.md): Zod v4 primitives reference generated from source at d40c3299.
-- [Coercion](https://bt5634.github.io/zod-community-reference/coercion.md): Zod v4 coercion reference generated from source at d40c3299.
-- [Strings](https://bt5634.github.io/zod-community-reference/strings.md): Zod v4 strings reference generated from source at d40c3299.
-- [Numbers](https://bt5634.github.io/zod-community-reference/numbers.md): Zod v4 numbers reference generated from source at d40c3299.
-- [Booleans and nullish primitives](https://bt5634.github.io/zod-community-reference/booleans.md): Zod v4 booleans and nullish primitives reference generated from source at d40c3299.
-- [Dates and ISO formats](https://bt5634.github.io/zod-community-reference/dates.md): Zod v4 dates and iso formats reference generated from source at d40c3299.
-- [Enums](https://bt5634.github.io/zod-community-reference/enums.md): Zod v4 enums reference generated from source at d40c3299.
-- [Literals](https://bt5634.github.io/zod-community-reference/literals.md): Zod v4 literals reference generated from source at d40c3299.
-- [Objects](https://bt5634.github.io/zod-community-reference/objects.md): Zod v4 objects reference generated from source at d40c3299.
-- [Arrays](https://bt5634.github.io/zod-community-reference/arrays.md): Zod v4 arrays reference generated from source at d40c3299.
-- [Tuples](https://bt5634.github.io/zod-community-reference/tuples.md): Zod v4 tuples reference generated from source at d40c3299.
-- [Records](https://bt5634.github.io/zod-community-reference/records.md): Zod v4 records reference generated from source at d40c3299.
-- [Maps and sets](https://bt5634.github.io/zod-community-reference/maps-sets.md): Zod v4 maps and sets reference generated from source at d40c3299.
-- [Unions and intersections](https://bt5634.github.io/zod-community-reference/unions.md): Zod v4 unions and intersections reference generated from source at d40c3299.
-- [Optional, nullable, default, catch](https://bt5634.github.io/zod-community-reference/optionals.md): Zod v4 optional, nullable, default, catch reference generated from source at d40c3299.
-- [Refinements](https://bt5634.github.io/zod-community-reference/refinements.md): Zod v4 refinements reference generated from source at d40c3299.
-- [Transformations](https://bt5634.github.io/zod-community-reference/transformations.md): Zod v4 transformations reference generated from source at d40c3299.
-- [Pipelines](https://bt5634.github.io/zod-community-reference/pipelines.md): Zod v4 pipelines reference generated from source at d40c3299.
-- [Parsing](https://bt5634.github.io/zod-community-reference/parsing.md): Zod v4 parsing reference generated from source at d40c3299.
-- [Type inference](https://bt5634.github.io/zod-community-reference/type-inference.md): Zod v4 type inference reference generated from source at d40c3299.
-- [Custom and function schemas](https://bt5634.github.io/zod-community-reference/custom.md): Zod v4 custom and function schemas reference generated from source at d40c3299.
-- [Recursive schemas](https://bt5634.github.io/zod-community-reference/recursive.md): Zod v4 recursive schemas reference generated from source at d40c3299.
-- [Error handling](https://bt5634.github.io/zod-community-reference/error-handling.md): Zod v4 error handling reference generated from source at d40c3299.
-- [Formatting errors](https://bt5634.github.io/zod-community-reference/error-formatting.md): Zod v4 formatting errors reference generated from source at d40c3299.
-- [JSON Schema](https://bt5634.github.io/zod-community-reference/json-schema.md): Zod v4 json schema reference generated from source at d40c3299.
-- [Metadata and registry](https://bt5634.github.io/zod-community-reference/metadata.md): Zod v4 metadata and registry reference generated from source at d40c3299.
+- [Introduction](https://zod-community-reference.makes.fyi/introduction.md): Zod v4 introduction reference generated from source at d40c3299.
+- [Why Zod](https://zod-community-reference.makes.fyi/why-zod.md): Zod v4 why zod reference generated from source at d40c3299.
+- [Basic usage](https://zod-community-reference.makes.fyi/basic-usage.md): Zod v4 basic usage reference generated from source at d40c3299.
+- [Primitives](https://zod-community-reference.makes.fyi/primitives.md): Zod v4 primitives reference generated from source at d40c3299.
+- [Coercion](https://zod-community-reference.makes.fyi/coercion.md): Zod v4 coercion reference generated from source at d40c3299.
+- [Strings](https://zod-community-reference.makes.fyi/strings.md): Zod v4 strings reference generated from source at d40c3299.
+- [Numbers](https://zod-community-reference.makes.fyi/numbers.md): Zod v4 numbers reference generated from source at d40c3299.
+- [Booleans and nullish primitives](https://zod-community-reference.makes.fyi/booleans.md): Zod v4 booleans and nullish primitives reference generated from source at d40c3299.
+- [Dates and ISO formats](https://zod-community-reference.makes.fyi/dates.md): Zod v4 dates and iso formats reference generated from source at d40c3299.
+- [Enums](https://zod-community-reference.makes.fyi/enums.md): Zod v4 enums reference generated from source at d40c3299.
+- [Literals](https://zod-community-reference.makes.fyi/literals.md): Zod v4 literals reference generated from source at d40c3299.
+- [Objects](https://zod-community-reference.makes.fyi/objects.md): Zod v4 objects reference generated from source at d40c3299.
+- [Arrays](https://zod-community-reference.makes.fyi/arrays.md): Zod v4 arrays reference generated from source at d40c3299.
+- [Tuples](https://zod-community-reference.makes.fyi/tuples.md): Zod v4 tuples reference generated from source at d40c3299.
+- [Records](https://zod-community-reference.makes.fyi/records.md): Zod v4 records reference generated from source at d40c3299.
+- [Maps and sets](https://zod-community-reference.makes.fyi/maps-sets.md): Zod v4 maps and sets reference generated from source at d40c3299.
+- [Unions and intersections](https://zod-community-reference.makes.fyi/unions.md): Zod v4 unions and intersections reference generated from source at d40c3299.
+- [Optional, nullable, default, catch](https://zod-community-reference.makes.fyi/optionals.md): Zod v4 optional, nullable, default, catch reference generated from source at d40c3299.
+- [Refinements](https://zod-community-reference.makes.fyi/refinements.md): Zod v4 refinements reference generated from source at d40c3299.
+- [Transformations](https://zod-community-reference.makes.fyi/transformations.md): Zod v4 transformations reference generated from source at d40c3299.
+- [Pipelines](https://zod-community-reference.makes.fyi/pipelines.md): Zod v4 pipelines reference generated from source at d40c3299.
+- [Parsing](https://zod-community-reference.makes.fyi/parsing.md): Zod v4 parsing reference generated from source at d40c3299.
+- [Type inference](https://zod-community-reference.makes.fyi/type-inference.md): Zod v4 type inference reference generated from source at d40c3299.
+- [Custom and function schemas](https://zod-community-reference.makes.fyi/custom.md): Zod v4 custom and function schemas reference generated from source at d40c3299.
+- [Recursive schemas](https://zod-community-reference.makes.fyi/recursive.md): Zod v4 recursive schemas reference generated from source at d40c3299.
+- [Error handling](https://zod-community-reference.makes.fyi/error-handling.md): Zod v4 error handling reference generated from source at d40c3299.
+- [Formatting errors](https://zod-community-reference.makes.fyi/error-formatting.md): Zod v4 formatting errors reference generated from source at d40c3299.
+- [JSON Schema](https://zod-community-reference.makes.fyi/json-schema.md): Zod v4 json schema reference generated from source at d40c3299.
+- [Metadata and registry](https://zod-community-reference.makes.fyi/metadata.md): Zod v4 metadata and registry reference generated from source at d40c3299.

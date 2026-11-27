@@ -1,217 +1,217 @@
 {
-  "/zod-community-reference/introduction.md": {
+  "/introduction.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/introduction.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/introduction.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/why-zod.md": {
+  "/why-zod.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/why-zod.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/why-zod.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/basic-usage.md": {
+  "/basic-usage.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/basic-usage.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/basic-usage.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/primitives.md": {
+  "/primitives.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/primitives.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/primitives.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/coercion.md": {
+  "/coercion.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/coercion.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/coercion.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/strings.md": {
+  "/strings.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/strings.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/strings.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/numbers.md": {
+  "/numbers.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/numbers.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/numbers.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/booleans.md": {
+  "/booleans.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/booleans.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/booleans.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/dates.md": {
+  "/dates.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/dates.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/dates.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/enums.md": {
+  "/enums.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/enums.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/enums.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/literals.md": {
+  "/literals.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/literals.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/literals.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/objects.md": {
+  "/objects.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/objects.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/objects.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/arrays.md": {
+  "/arrays.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/arrays.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/arrays.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/tuples.md": {
+  "/tuples.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/tuples.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/tuples.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/records.md": {
+  "/records.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/records.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/records.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/maps-sets.md": {
+  "/maps-sets.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/maps-sets.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/maps-sets.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/unions.md": {
+  "/unions.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/unions.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/unions.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/optionals.md": {
+  "/optionals.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/optionals.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/optionals.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/refinements.md": {
+  "/refinements.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/refinements.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/refinements.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/transformations.md": {
+  "/transformations.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/transformations.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/transformations.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/pipelines.md": {
+  "/pipelines.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/pipelines.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/pipelines.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/parsing.md": {
+  "/parsing.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/parsing.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/parsing.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/type-inference.md": {
+  "/type-inference.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/type-inference.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/type-inference.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/custom.md": {
+  "/custom.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/custom.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/custom.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/recursive.md": {
+  "/recursive.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/recursive.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/recursive.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/error-handling.md": {
+  "/error-handling.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/error-handling.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/error-handling.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/error-formatting.md": {
+  "/error-formatting.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/error-formatting.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/error-formatting.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/json-schema.md": {
+  "/json-schema.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/json-schema.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/json-schema.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/metadata.md": {
+  "/metadata.md": {
     "Content-Type": "text/markdown; charset=utf-8",
-    "Link": "<https://bt5634.github.io/zod-community-reference/metadata.html>; rel=\"canonical\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\""
+    "Link": "<https://zod-community-reference.makes.fyi/metadata.html>; rel=\"canonical\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\""
   },
-  "/zod-community-reference/documents.json": {
+  "/documents.json": {
     "Content-Type": "application/json; charset=utf-8"
   },
-  "/zod-community-reference/llms.txt": {
+  "/llms.txt": {
     "Content-Type": "text/plain; charset=utf-8"
   },
-  "/zod-community-reference/llms-full.txt": {
+  "/llms-full.txt": {
     "Content-Type": "text/plain; charset=utf-8"
   },
-  "/zod-community-reference/introduction.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/introduction.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/introduction.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/introduction.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/why-zod.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/why-zod.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/why-zod.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/why-zod.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/basic-usage.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/basic-usage.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/basic-usage.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/basic-usage.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/primitives.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/primitives.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/primitives.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/primitives.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/coercion.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/coercion.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/coercion.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/coercion.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/strings.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/strings.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/strings.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/strings.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/numbers.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/numbers.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/numbers.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/numbers.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/booleans.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/booleans.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/booleans.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/booleans.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/dates.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/dates.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/dates.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/dates.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/enums.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/enums.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/enums.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/enums.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/literals.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/literals.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/literals.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/literals.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/objects.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/objects.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/objects.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/objects.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/arrays.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/arrays.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/arrays.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/arrays.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/tuples.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/tuples.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/tuples.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/tuples.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/records.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/records.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/records.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/records.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/maps-sets.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/maps-sets.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/maps-sets.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/maps-sets.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/unions.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/unions.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/unions.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/unions.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/optionals.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/optionals.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/optionals.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/optionals.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/refinements.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/refinements.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/refinements.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/refinements.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/transformations.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/transformations.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/transformations.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/transformations.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/pipelines.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/pipelines.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/pipelines.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/pipelines.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/parsing.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/parsing.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/parsing.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/parsing.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/type-inference.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/type-inference.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/type-inference.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/type-inference.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/custom.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/custom.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/custom.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/custom.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/recursive.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/recursive.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/recursive.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/recursive.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/error-handling.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/error-handling.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/error-handling.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/error-handling.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/error-formatting.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/error-formatting.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/error-formatting.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/error-formatting.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/json-schema.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/json-schema.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/json-schema.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/json-schema.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/metadata.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/metadata.md>; rel=\"alternate\"; type=\"text/markdown\", <https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/metadata.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/metadata.md>; rel=\"alternate\"; type=\"text/markdown\", <https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   },
-  "/zod-community-reference/404.html": {
-    "Link": "<https://bt5634.github.io/zod-community-reference/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  "/404.html": {
+    "Link": "<https://zod-community-reference.makes.fyi/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
   }
 }

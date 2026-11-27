@@ -2,7 +2,7 @@
 
 ### Introduction
 
-Path: `/zod-community-reference/introduction.html`
+Path: `/introduction.html`
 
 # Introduction {#introduction}
 
@@ -25,7 +25,7 @@ This documentation set was generated with Sourcey from the public source at pinn
 
 ### Why Zod
 
-Path: `/zod-community-reference/why-zod.html`
+Path: `/why-zod.html`
 
 # Why Zod {#why-zod}
 
@@ -47,7 +47,7 @@ Typical uses: API input boundaries, form validation, config loading, structured-
 
 ### Basic usage
 
-Path: `/zod-community-reference/basic-usage.html`
+Path: `/basic-usage.html`
 
 # Basic usage {#basic-usage}
 
@@ -78,7 +78,7 @@ type Value = z.infer<typeof Schema>;
 
 ### Primitives
 
-Path: `/zod-community-reference/primitives.html`
+Path: `/primitives.html`
 
 # Primitives {#primitives}
 
@@ -104,7 +104,7 @@ z.never();   // no valid values
 
 ### Coercion
 
-Path: `/zod-community-reference/coercion.html`
+Path: `/coercion.html`
 
 # Coercion {#coercion}
 
@@ -124,7 +124,7 @@ Coercion is intentionally equivalent to calling the global constructor (`String`
 
 ### Strings
 
-Path: `/zod-community-reference/strings.html`
+Path: `/strings.html`
 
 # Strings {#strings}
 
@@ -153,7 +153,7 @@ z.uuid().parse("123e4567-e89b-12d3-a456-426614174000");
 
 ### Numbers
 
-Path: `/zod-community-reference/numbers.html`
+Path: `/numbers.html`
 
 # Numbers {#numbers}
 
@@ -176,7 +176,7 @@ z.number().safe(); // within Number.MIN_SAFE_INTEGER..MAX_SAFE_INTEGER
 
 ### Booleans and nullish primitives
 
-Path: `/zod-community-reference/booleans.html`
+Path: `/booleans.html`
 
 # Booleans and nullish primitives {#booleans-and-nullish-primitives}
 
@@ -196,7 +196,7 @@ z.void().parse(undefined);
 
 ### Dates and ISO formats
 
-Path: `/zod-community-reference/dates.html`
+Path: `/dates.html`
 
 # Dates and ISO formats {#dates-and-iso-formats}
 
@@ -220,7 +220,7 @@ To accept either representation, use a union of `z.date()` and `z.iso.datetime()
 
 ### Enums
 
-Path: `/zod-community-reference/enums.html`
+Path: `/enums.html`
 
 # Enums {#enums}
 
@@ -241,7 +241,7 @@ Use `z.discriminatedUnion` (see Unions) rather than a plain union when every bra
 
 ### Literals
 
-Path: `/zod-community-reference/literals.html`
+Path: `/literals.html`
 
 # Literals {#literals}
 
@@ -268,7 +268,7 @@ Multiple literal alternatives are usually better expressed with `z.enum([...])`,
 
 ### Objects
 
-Path: `/zod-community-reference/objects.html`
+Path: `/objects.html`
 
 # Objects {#objects}
 
@@ -298,7 +298,7 @@ const Patched = User.partial();
 
 ### Arrays
 
-Path: `/zod-community-reference/arrays.html`
+Path: `/arrays.html`
 
 # Arrays {#arrays}
 
@@ -321,7 +321,7 @@ If you need to reject duplicate elements, use `.refine(a => new Set(a).size === 
 
 ### Tuples
 
-Path: `/zod-community-reference/tuples.html`
+Path: `/tuples.html`
 
 # Tuples {#tuples}
 
@@ -344,7 +344,7 @@ For heterogeneous arrays with optional trailing positions, `z.tuple([...])` with
 
 ### Records
 
-Path: `/zod-community-reference/records.html`
+Path: `/records.html`
 
 # Records {#records}
 
@@ -367,7 +367,7 @@ For dictionaries built from a fixed set of keys, `z.object({...})` gives per-key
 
 ### Maps and sets
 
-Path: `/zod-community-reference/maps-sets.html`
+Path: `/maps-sets.html`
 
 # Maps and sets {#maps-and-sets}
 
@@ -387,7 +387,7 @@ Both constructors accept size checks: `.min(n)`, `.max(n)`, `.size(n)`. If your 
 
 ### Unions and intersections
 
-Path: `/zod-community-reference/unions.html`
+Path: `/unions.html`
 
 # Unions and intersections {#unions-and-intersections}
 
@@ -414,7 +414,7 @@ z.discriminatedUnion("kind", [
 
 ### Optional, nullable, default, catch
 
-Path: `/zod-community-reference/optionals.html`
+Path: `/optionals.html`
 
 # Optional, nullable, default, catch {#optional-nullable-default-catch}
 
@@ -436,7 +436,7 @@ z.string().catch("fallback");    // invalid -> "fallback"
 
 ### Refinements
 
-Path: `/zod-community-reference/refinements.html`
+Path: `/refinements.html`
 
 # Refinements {#refinements}
 
@@ -459,7 +459,7 @@ Refinements can be async (`.refine(async v => ...)`); then the schema must be pa
 
 ### Transformations
 
-Path: `/zod-community-reference/transformations.html`
+Path: `/transformations.html`
 
 # Transformations {#transformations}
 
@@ -484,7 +484,7 @@ When a transformed schema is nested in an object, `z.input<typeof Schema>` and `
 
 ### Pipelines
 
-Path: `/zod-community-reference/pipelines.html`
+Path: `/pipelines.html`
 
 # Pipelines {#pipelines}
 
@@ -506,7 +506,7 @@ Pipelines are the recommended way to combine parsing with validation: the first 
 
 ### Parsing
 
-Path: `/zod-community-reference/parsing.html`
+Path: `/parsing.html`
 
 # Parsing {#parsing}
 
@@ -525,7 +525,7 @@ By default parsing strips unknown object keys. `z.strictObject` rejects them; `z
 
 ### Type inference
 
-Path: `/zod-community-reference/type-inference.html`
+Path: `/type-inference.html`
 
 # Type inference {#type-inference}
 
@@ -546,7 +546,7 @@ To require that a TypeScript type matches a schema, use `z.satisfies<MyType>()(s
 
 ### Custom and function schemas
 
-Path: `/zod-community-reference/custom.html`
+Path: `/custom.html`
 
 # Custom and function schemas {#custom-and-function-schemas}
 
@@ -569,7 +569,7 @@ const Sum = z.function()
 
 ### Recursive schemas
 
-Path: `/zod-community-reference/recursive.html`
+Path: `/recursive.html`
 
 # Recursive schemas {#recursive-schemas}
 
@@ -588,7 +588,7 @@ For serialization with JSON Schema conversion, assign an `id` via `.meta({ id: "
 
 ### Error handling
 
-Path: `/zod-community-reference/error-handling.html`
+Path: `/error-handling.html`
 
 # Error handling {#error-handling}
 
@@ -613,7 +613,7 @@ Each issue has a `code` (for example `invalid_type`, `too_small`, `unrecognized_
 
 ### Formatting errors
 
-Path: `/zod-community-reference/error-formatting.html`
+Path: `/error-formatting.html`
 
 # Formatting errors {#formatting-errors}
 
@@ -639,7 +639,7 @@ if (!result.success) {
 
 ### JSON Schema
 
-Path: `/zod-community-reference/json-schema.html`
+Path: `/json-schema.html`
 
 # JSON Schema {#json-schema}
 
@@ -662,7 +662,7 @@ Zod-specific checks such as `.refine()` and `.transform()` have no JSON Schema e
 
 ### Metadata and registry
 
-Path: `/zod-community-reference/metadata.html`
+Path: `/metadata.html`
 
 # Metadata and registry {#metadata-and-registry}
 
