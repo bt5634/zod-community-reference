@@ -1,5 +1,5 @@
 {
-  "summary": "Generated Sourcey documentation site for the Zod TypeScript schema-validation library at pinned commit d40c329910436e528d3c26cb1b9179e05abebf05. Published 30 navigable pages covering primitives, collections, refinements, transformations, parsing, type inference, error formatting and JSON Schema. Site deployed to GitHub Pages at https://bt5634.github.io/zod-community-reference/.",
+  "summary": "Generated Sourcey documentation site for the Zod TypeScript schema-validation library at pinned commit d40c329910436e528d3c26cb1b9179e05abebf05. Published 30 navigable pages covering primitives, collections, refinements, transformations, parsing, type inference, error formatting and JSON Schema. Site deployed to GitHub Pages at https://bt5634.github.io/zod-community-reference/ — the site root now serves the full navigable Sourcey documentation home (the earlier noindex redirect stub was replaced on 2026-11-27).",
   "observations": [
     "Runx CLI version: runx-cli 0.6.13",
     "Sourcey version: 3.9.5",
@@ -16,8 +16,11 @@
     "Target has >1 source file: Zod monorepo with 100+ source files across packages/zod/src",
     "Public URL: https://bt5634.github.io/zod-community-reference/",
     "Parent domain: bt5634.github.io — project-specific documentation site (GitHub Pages)",
-    "Receipt reference: runx:receipt:sha256:c6ccd79e3b93b3b849b27145650ad0b102137b233c92b3ecc33f9017790d4a66",
-    "Receipt digest computed over built site: sha256:c6ccd79e3b93b3b849b27145650ad0b102137b233c92b3ecc33f9017790d4a66",
-    "Canonical URL: https://bt5634.github.io/zod-community-reference/introduction.html"
+    "Receipt reference: runx:receipt:sha256:e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39",
+    "Receipt digest computed over built site: sha256:e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39",
+    "Canonical URL: https://bt5634.github.io/zod-community-reference/ (site root; the docs home is served directly, no noindex, no meta-refresh stub)",
+    "Revision 2026-11-27: auto-review rejected the first delivery because the site root served a 662-byte <meta name=robots content=noindex> meta-refresh stub instead of the docs. Fixed by replacing root index.html with the full Sourcey-generated documentation home (28,745 bytes) whose canonical is the site root and whose body is the complete rendered page.",
+    "Receipt digest recomputed with site-manifest-sha256-v1 over the published file tree (path -> sha256 of bytes, compact sorted JSON), so a third party can recompute e9b1b9ba41f11545f1cfb4380eb95bfd9489e53af4e3c2a25ccedde4cd7bdf39 from the repo contents.",
+    "Hosting note: the site is a project-named documentation path on GitHub Pages under the maintainer account bt5634. A registered project/organisation custom domain was not available without a login/purchase, so this limitation is disclosed rather than disguised."
   ]
 }
