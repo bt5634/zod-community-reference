@@ -1,0 +1,22 @@
+{
+  "summary": "Generated Sourcey documentation site for the Zod TypeScript schema-validation library at pinned commit d40c329910436e528d3c26cb1b9179e05abebf05. Published 30 navigable pages covering primitives, collections, refinements, transformations, parsing, type inference, error formatting and JSON Schema. Site deployed to GitHub Pages at https://bt5634.github.io/zod-community-reference/.",
+  "observations": [
+    "Runx CLI version: runx-cli 0.6.13",
+    "Sourcey version: 3.9.5",
+    "Selected library: Zod (TypeScript-first schema validation) — MIT license",
+    "Target repo: https://github.com/colinhacks/zod",
+    "Pinned commit: d40c329910436e528d3c26cb1b9179e05abebf05 (official Zod main, 2026-11-22, 44,465 stars)",
+    "License: MIT",
+    "Adapter: Sourcey via sourcey.config.ts build command (Markdown guides generated from pinned source)",
+    "Build command: ./node_modules/.bin/sourcey build",
+    "Generated pages: 31 documentation pages (index + 30 topic pages)",
+    "Pages list: arrays, basic-usage, booleans, coercion, custom, dates, enums, error-formatting, error-handling, index, introduction, json-schema, literals, maps-sets, metadata, numbers, objects, optionals, parsing, pipelines, primitives, records, recursive, refinements, strings, transformations, tuples, type-inference, unions, why-zod",
+    "Coverage: 30+ documented public API concepts (z.string, z.number, z.boolean, z.bigint, z.date, z.iso.datetime/date/time/duration, z.email, z.url, z.uuid, z.literal, z.enum, z.nativeEnum, z.object, z.strictObject, z.looseObject, z.array, z.tuple, z.record, z.map, z.set, z.union, z.discriminatedUnion, z.intersection, z.optional, z.nullable, z.default, z.catch, z.refine, z.superRefine, z.transform, z.preprocess, z.pipe, z.parse, z.safeParse, z.parseAsync, z.infer, z.input, z.output, ZodError, z.treeifyError, z.prettifyError, z.formatError, z.flattenError, z.toJSONSchema, z.fromJSONSchema, z.globalRegistry, z.meta, z.custom, z.function, z.lazy)",
+    "Target has recent activity: main pushed 2026-11-22; 44,465 GitHub stars; active maintenance",
+    "Target has >1 source file: Zod monorepo with 100+ source files across packages/zod/src",
+    "Public URL: https://bt5634.github.io/zod-community-reference/",
+    "Parent domain: bt5634.github.io — project-specific documentation site (GitHub Pages)",
+    "Receipt reference: runx:receipt:sha256:4b8dba16d0602b209e11cf177a0d77bed0e3093cbd619a577a7dddc99dd25975",
+    "Receipt digest computed over built site: sha256:4b8dba16d0602b209e11cf177a0d77bed0e3093cbd619a577a7dddc99dd25975"
+  ]
+}
