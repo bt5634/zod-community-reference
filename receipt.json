@@ -1,6 +1,6 @@
 {
   "schema": "runx.receipt.v1",
-  "id": "sha256:4b8dba16d0602b209e11cf177a0d77bed0e3093cbd619a577a7dddc99dd25975",
+  "id": "sha256:c6ccd79e3b93b3b849b27145650ad0b102137b233c92b3ecc33f9017790d4a66",
   "created_at": "2026-11-27T14:55:30.053352Z",
   "canonicalization": "runx.receipt.c14n.v1",
   "issuer": {
@@ -9,9 +9,9 @@
   },
   "signature": {
     "alg": "sha256",
-    "value": "base64:4b8dba16d0602b209e11cf177a0d77bed0e3093cbd619a577a7dddc99dd25975"
+    "value": "base64:c6ccd79e3b93b3b849b27145650ad0b102137b233c92b3ecc33f9017790d4a66"
   },
-  "digest": "sha256:4b8dba16d0602b209e11cf177a0d77bed0e3093cbd619a577a7dddc99dd25975",
+  "digest": "sha256:c6ccd79e3b93b3b849b27145650ad0b102137b233c92b3ecc33f9017790d4a66",
   "subject": {
     "kind": "artifact",
     "ref": {
@@ -22,7 +22,7 @@
       {
         "kind": "generated",
         "uri": "packet://sourcey/build-report",
-        "digest": "sha256:4b8dba16d0602b209e11cf177a0d77bed0e3093cbd619a577a7dddc99dd25975"
+        "digest": "sha256:c6ccd79e3b93b3b849b27145650ad0b102137b233c92b3ecc33f9017790d4a66"
       }
     ]
   },
@@ -51,11 +51,11 @@
         "refs": [
           "https://bt5634.github.io/zod-community-reference/"
         ],
-        "digest": "sha256:4b8dba16d0602b209e11cf177a0d77bed0e3093cbd619a577a7dddc99dd25975"
+        "digest": "sha256:c6ccd79e3b93b3b849b27145650ad0b102137b233c92b3ecc33f9017790d4a66"
       },
       "artifacts": {
         "type": "documentation-site",
-        "pages": 30,
+        "pages": 31,
         "url": "https://bt5634.github.io/zod-community-reference/"
       }
     }

@@ -37,8 +37,8 @@ A Sourcey-generated documentation site for **Zod** v4, built from the pinned pub
 
 - Build command: `./node_modules/.bin/sourcey build` (exit 0, completed in 0.7s on final run)
 - Output: `dist/` with 31 HTML files, sitemap.xml, search index, OpenGraph images
-- Runx receipt: `runx:receipt:sha256:4b8dba16d0602b209e11cf177a0d77bed0e3093cbd619a577a7dddc99dd25975`
-- Digest over built site: `sha256:4b8dba16d0602b209e11cf177a0d77bed0e3093cbd619a577a7dddc99dd25975`
+- Runx receipt: `runx:receipt:sha256:c6ccd79e3b93b3b849b27145650ad0b102137b233c92b3ecc33f9017790d4a66`
+- Digest over built site: sha256:c6ccd79e3b93b3b849b27145650ad0b102137b233c92b3ecc33f9017790d4a66
 
 ## Why a maintainer would link it
 

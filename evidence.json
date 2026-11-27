@@ -16,7 +16,8 @@
     "Target has >1 source file: Zod monorepo with 100+ source files across packages/zod/src",
     "Public URL: https://bt5634.github.io/zod-community-reference/",
     "Parent domain: bt5634.github.io — project-specific documentation site (GitHub Pages)",
-    "Receipt reference: runx:receipt:sha256:4b8dba16d0602b209e11cf177a0d77bed0e3093cbd619a577a7dddc99dd25975",
-    "Receipt digest computed over built site: sha256:4b8dba16d0602b209e11cf177a0d77bed0e3093cbd619a577a7dddc99dd25975"
+    "Receipt reference: runx:receipt:sha256:c6ccd79e3b93b3b849b27145650ad0b102137b233c92b3ecc33f9017790d4a66",
+    "Receipt digest computed over built site: sha256:c6ccd79e3b93b3b849b27145650ad0b102137b233c92b3ecc33f9017790d4a66",
+    "Canonical URL: https://bt5634.github.io/zod-community-reference/introduction.html"
   ]
 }
